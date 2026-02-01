@@ -13,7 +13,7 @@ This library allows you to run Lua scripts on the Pico, with a custom `print()` 
 
 ## Features
 
-- Full Lua 5.4 support (standard libraries)
+- Full Lua 5.3.6 support (standard libraries)
 - Custom `print()` function for Serial output
 - Simple C API for executing Lua scripts and registering C functions
 - Designed for bare-metal Raspberry Pi Pico projects
