@@ -47,7 +47,7 @@ target_link_libraries(your_project PRIVATE lua_wrapper)
 
 Include the header in your project:
 
-```bash
+```C
 #include "LuaWrapper.h"
 ```
 
