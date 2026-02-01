@@ -123,7 +123,8 @@ MyPicoProject/
 ├── lib/
 │   └── LuaWrapper/          # Your LuaWrapper library
 │       ├── LuaWrapper.h
-│       └── LuaWrapper.c
+│       ├── LuaWrapper.c	
+│       └── lua/
 └── pico_sdk_import.cmake
 ```
 
